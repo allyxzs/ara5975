@@ -1,0 +1,10 @@
+name: ara5975
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fences, Roads & Improvements Planner — Map of fences, gates and internal roads (ARA 5975, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5975:
+    main: src/main.cr
